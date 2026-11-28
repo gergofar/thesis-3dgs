@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "waymo-scene"
+version = "0.1.0"
+readme = "README.md"
+description = "The on-disk contract between the Waymo extractor and the training code"
+authors = [
+    {name = "Gergő Fár"}
+]
+# Deliberately NO torch. This package is installed into the extractor's Docker image
+# (TensorFlow 2.12, numpy 1.23, Python 3.10) as well as into the training environment;
+# pulling torch in would double the image for nothing. Anything that needs a tensor
+# belongs in micro_splatting, which wraps this.
+dependencies = [
+    "numpy",
+    "opencv-python-headless",
+    "plyfile",
+]
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

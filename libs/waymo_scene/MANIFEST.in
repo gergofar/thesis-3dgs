@@ -1,0 +1,10 @@
+# The sdist ships the tests so an installed package can prove itself — but NOT the
+# Waymo-derived fixture. `tests/fixtures/waymo_rs_reference.npz` holds 6 000 real
+# LiDAR points and Waymo's own reference projections: dataset content under the
+# Waymo Open Dataset terms, and packaging it would hand Waymo data to anyone who
+# downloads the sdist. (An earlier revision included it for test completeness; the
+# licensing cost outweighs the coverage.) The rolling-shutter reference test skips
+# LOUDLY when the fixture is absent — see tests/test_rolling_shutter.py — and the
+# fixture itself lives only in the repository, gated by NOTICE.md.
+recursive-include tests *.py
+recursive-exclude tests/fixtures *

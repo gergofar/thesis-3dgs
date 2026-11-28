@@ -1,0 +1,69 @@
+cff-version: 1.2.0
+title: "thesis-3dgs: 3D Gaussian Splatting for street scenes"
+message: "If you use this software, please cite it, and cite the papers and dataset it builds on (see NOTICE.md). Using it on Waymo data is governed by the Waymo Dataset License Agreement for Non-Commercial Use."
+type: software
+authors:
+  - family-names: Fár
+    given-names: Gergő
+version: 1.0.0
+date-released: "2026-11-28"
+license: PolyForm-Noncommercial-1.0.0
+repository-code: "https://github.com/gergofar/thesis-3dgs"
+abstract: >-
+  A pure-PyTorch implementation of 3D Gaussian Splatting with the static-background
+  recipe of Street Gaussians (LiDAR initialization and depth supervision) and a
+  rolling-shutter camera model, trained on Waymo Open Dataset street segments on
+  Apple Silicon.
+keywords:
+  - 3D Gaussian Splatting
+  - novel view synthesis
+  - Waymo Open Dataset
+  - autonomous driving
+
+references:
+  - type: article
+    title: "3D Gaussian Splatting for Real-Time Radiance Field Rendering"
+    authors:
+      - family-names: Kerbl
+        given-names: Bernhard
+      - family-names: Kopanas
+        given-names: Georgios
+      - family-names: Leimkühler
+        given-names: Thomas
+      - family-names: Drettakis
+        given-names: George
+    journal: "ACM Transactions on Graphics"
+    year: 2023
+    volume: 42
+    issue: 4
+
+  - type: article
+    title: "Street Gaussians: Modeling Dynamic Urban Scenes with Gaussian Splatting"
+    authors:
+      - family-names: Yan
+        given-names: Yunzhi
+      - family-names: Lin
+        given-names: Haotong
+      - family-names: Zhou
+        given-names: Chenxu
+      - family-names: Wang
+        given-names: Weijie
+      - family-names: Sun
+        given-names: Haiyang
+      - family-names: Zhan
+        given-names: Kun
+      - family-names: Lang
+        given-names: Xianpeng
+      - family-names: Zhou
+        given-names: Xiaowei
+      - family-names: Peng
+        given-names: Sida
+    year: 2024
+    notes: "arXiv:2401.01339"
+
+  - type: article
+    title: "Scalability in Perception for Autonomous Driving: Waymo Open Dataset"
+    authors:
+      - name: "Waymo LLC"
+    year: 2020
+    notes: "CVPR 2020. Dataset used under the Waymo Dataset License Agreement for Non-Commercial Use; see NOTICE.md."

@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "micro-splatting"
+version = "0.1.0"
+readme = "README.md"
+description = "Pure-PyTorch 3D Gaussian Splatting (Kerbl et al. 2023) with the Street Gaussians street-scene recipe, on Apple Silicon MPS"
+authors = [
+    {name = "Gergő Fár"}
+]
+dependencies = [
+    "torch",
+    "numpy",
+    "matplotlib",
+    "tqdm",
+    "opencv-python-headless",
+    "plyfile",
+    "scipy",
+    "waymo-scene",
+]
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "coverage>=7.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts  = "-q --strict-markers"
+filterwarnings = [
+    # PyTorch occasionally surfaces deprecation warnings from internal ops — fine for tests
+    "ignore::DeprecationWarning",
+]
+
+[tool.coverage.run]
+source = ["src/micro_splatting"]
+
+[tool.coverage.report]
+# Platform-conditional branches we cannot exercise from a single test run on
+# Apple Silicon: the CUDA-only and pure-CPU-only auto_select fallbacks.
+exclude_also = [
+    "if torch.cuda.is_available\\(\\):",
+    "return cls\\(device=torch.device\\(.cpu.\\)\\)",
+]
+show_missing = true
+skip_covered = true

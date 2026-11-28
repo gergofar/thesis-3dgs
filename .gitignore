@@ -1,0 +1,73 @@
+# Data inputs and generated outputs
+data/waymo/raw/*
+data/waymo/processed/*
+# The extractor's staging and rollback directories (transactional swap).
+data/waymo/processed.incoming/
+data/waymo/processed.previous/
+# Earlier segments' processed datasets, kept byte-identical so their models stay
+# evaluable (evaluation refuses a dataset that no longer matches its fingerprint).
+data/waymo/archive/
+!data/waymo/raw/.gitkeep
+!data/waymo/processed/.gitkeep
+
+# Not redistributable, kept only as local copies (see NOTICE.md):
+#   - the source papers' PDFs (their authors' and publishers' copyright; the docs link
+#     to arXiv instead);
+#   - the rolling-shutter reference fixture: 6 000 real Waymo LiDAR points with Waymo's
+#     own projections, i.e. Waymo Open Dataset content. Its test skips without it.
+docs/papers/*.pdf
+libs/waymo_scene/tests/fixtures/
+
+# Model/checkpoint outputs
+models/*
+!models/.gitkeep
+# The sidecar and evaluation reports ARE the citable record of a run — small
+# JSON (hashes, config, split, metrics; no imagery), tracked so the numbers the
+# docs quote resolve to artefacts. The heavy .ply / .ckpt.pt stay ignored; the
+# PLY's SHA-256 lives inside its tracked sidecar.
+!models/*.json
+checkpoints/
+outputs/
+runs/
+wandb/
+*.ckpt
+*.pt
+*.pth
+
+# Python environments and packaging
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Python caches and tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+local_settings.py
+
+# IDE/editor files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+.AppleDouble
+.LSOverride

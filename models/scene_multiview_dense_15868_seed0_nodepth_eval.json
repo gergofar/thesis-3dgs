@@ -1,0 +1,2050 @@
+{
+  "report_version": 1,
+  "model": {
+    "path": "../models/scene_multiview_dense_15868_seed0_nodepth.ply",
+    "ply_sha256": "51ed3e48e120a54ccec9c0b8adf1e1a79379a3db2b35bec733e473a2732cdd7f",
+    "iterations": 7000,
+    "provenance": {
+      "git": {
+        "commit": "e16be1f99d8e446f957e10fc4457b27aeb67cad5",
+        "dirty": false,
+        "source_sha256": "926fc2ed5699d30a314935b714595da6e5f2f802626ab150ec05de4033ae1a94",
+        "source_files": {
+          "libs/micro_splatting/pyproject.toml": "9745ac3ff5668f0c43e72dfb01e93612c9ff7db3f841fa9959edb8da20ff4e3b",
+          "libs/micro_splatting/src/micro_splatting/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "libs/micro_splatting/src/micro_splatting/constants.py": "8065f3d1f1b92fec2b11764df76e0141b82bbf386ddf861de9b47e2523622c23",
+          "libs/micro_splatting/src/micro_splatting/data/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "libs/micro_splatting/src/micro_splatting/data/camera.py": "dcdce2b5f88e0a86d7c64cce11e543b2d252cd70eb22886efe56f283d81081ee",
+          "libs/micro_splatting/src/micro_splatting/data/lidar.py": "c7fce185ee245bcbdfe382783b5ac58e25671d97b53b56a23ff9ca4d7edf6084",
+          "libs/micro_splatting/src/micro_splatting/data/model_store.py": "f95612fe7eaa7935aecd32b2bbcbe3542f2c8baa257d12e5b0bd648357f2b9ac",
+          "libs/micro_splatting/src/micro_splatting/data/ply_io.py": "b992d2585a623e2c2c43f4b874da51de65eacccc8b52d66f7943782449791337",
+          "libs/micro_splatting/src/micro_splatting/data/provenance.py": "8a0c04c28076e39807d5dbdda1c4055590ac69c53c42a3b8906e0e6546bc61e2",
+          "libs/micro_splatting/src/micro_splatting/data/rolling_shutter.py": "e94dcbc3cc024877911970b38179fdfe573dc707a6eda530c629a4855180c758",
+          "libs/micro_splatting/src/micro_splatting/data/sweeps.py": "8bd1fa1ef279b325b61596d8ab95e715d08e46d9192fa32380f96871cf97e85f",
+          "libs/micro_splatting/src/micro_splatting/data/waymo.py": "7053767bc698969a4389f328968366f40403d9992ea49d9f53f37c1ba06811ec",
+          "libs/micro_splatting/src/micro_splatting/gaussians/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "libs/micro_splatting/src/micro_splatting/gaussians/adam_state.py": "799edf8fc8302bcd73cd57caf8a507d51978532707838c929ba4881145e01358",
+          "libs/micro_splatting/src/micro_splatting/gaussians/gaussian_set_2d.py": "a864d3ffa5c8b991b126835d242a266523873e864f478e265158e293facbeb93",
+          "libs/micro_splatting/src/micro_splatting/gaussians/gaussian_set_3d.py": "4582bf4dd2c1ae912ea98782cade6afa0f260e3565a6e4e8b23932fe68f4e51f",
+          "libs/micro_splatting/src/micro_splatting/gaussians/gaussian_set_base.py": "f1d846cd6e3554442892fc2e7c00f69acd8e9f3eb3f702db949ab4fc765b68cf",
+          "libs/micro_splatting/src/micro_splatting/gaussians/spherical_harmonics.py": "835a09ee83bcac859e11b1d04924d916d830bb7dfd0ba5c061558de97ce48b98",
+          "libs/micro_splatting/src/micro_splatting/render/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "libs/micro_splatting/src/micro_splatting/render/output.py": "f858371ada928a81b49678f02e675afae544a942429e8ce7e4b137bda9588f80",
+          "libs/micro_splatting/src/micro_splatting/render/renderer_2d.py": "47b507cc5dda52c2a3c5883b7560fd657684408341858d87ed6ad8796ee8906f",
+          "libs/micro_splatting/src/micro_splatting/render/renderer_3d.py": "5b6519e8e6d0be32794b5d2dd8b83d5f8ba84e9e431036c8be8b4daea83417ed",
+          "libs/micro_splatting/src/micro_splatting/render/tiling.py": "2951abee18e21549e62e6e2d53d60bb4f63e2b7b45ed8b6fc5cfc1ecc99502ef",
+          "libs/micro_splatting/src/micro_splatting/training/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "libs/micro_splatting/src/micro_splatting/training/checkpoint.py": "51234849bf60b1fa5f7b75a6f4aa8bc975ffad6858457d3d4687b33bcb499102",
+          "libs/micro_splatting/src/micro_splatting/training/config.py": "b527624103d23530969dfa3ca6f9b59e0233d5099d0707bf325d965f18ed0751",
+          "libs/micro_splatting/src/micro_splatting/training/densifier.py": "16415985885f1e17d6ec98ef397e41b0572ee9ef717bb2c8593eee823429edd0",
+          "libs/micro_splatting/src/micro_splatting/training/loss_functions.py": "99948a71ea4665bc24738496caebe11aff9eb6dfd9dcb7b2c17b9a76b4fb68fa",
+          "libs/micro_splatting/src/micro_splatting/training/optimizer.py": "ca2e92b358cdf5832a16440ab9a1d035c0e4f5f0652d85ad8df953472ddd7dca",
+          "libs/micro_splatting/src/micro_splatting/training/schedule.py": "1a04e1ca58a5728fb06ebcde682bffa209bb3d241afb251b928e009397e719bd",
+          "libs/micro_splatting/src/micro_splatting/training/splat_loss.py": "156ee3ad1df9f89cc3b741322b141c7fa85d5a57a7bef3f223b3b2356bbcdde8",
+          "libs/micro_splatting/src/micro_splatting/training/splat_trainer.py": "5d429f23f376731e26998b9aac151126275ce36120aacbdaf9bfaf2af2ad7a5d",
+          "libs/micro_splatting/src/micro_splatting/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "libs/micro_splatting/src/micro_splatting/utils/device_context.py": "f6ac6be9187acfe88e23d07480787c3a7c6b09590d4c43c2b79762a431e4dd86",
+          "libs/waymo_scene/pyproject.toml": "bd9138b26992583bb43e2b12f786e082e267780fc41a95989f43a91a4be0b0e5",
+          "libs/waymo_scene/src/waymo_scene/__init__.py": "45b1dd1997b3a04772a891f6e2660e1692c2ec20349924a1ad1bebce64bfb08c",
+          "libs/waymo_scene/src/waymo_scene/boxes.py": "b42d3373ea863c9bdb309c3fe8ec97151a20ba1ebe8cc13d013b287737079207",
+          "libs/waymo_scene/src/waymo_scene/cameras.py": "45cbd3ba71402cf9b2c095d26f9c1f5c854fa92527485eb7442986c2aa96c60e",
+          "libs/waymo_scene/src/waymo_scene/layout.py": "a7bf2b782fff380e78cc8e83207507b990df69845868ea602dad89643d579af9",
+          "libs/waymo_scene/src/waymo_scene/ply.py": "0798d0557b18962f8d51fbd2d046802657fb1e6ed1a521f68c013e7beffda6b4",
+          "libs/waymo_scene/src/waymo_scene/rolling_shutter.py": "b24e7a9aa4058c1f5494a76ca10d1139c2a8b63fe7f1d983db453461799bb630",
+          "libs/waymo_scene/src/waymo_scene/sweeps.py": "36ee040e325f410207721fd8c8365da8b9c0737921533d260ca6aebc2eb048fe",
+          "libs/waymo_scene/src/waymo_scene/transforms.py": "700337d6b63e72f3d5c1e8f086dfcc86a06d36d362d97980cbcdbdab3af4c85c",
+          "notebooks/render_sample_2d_inference.ipynb": "deee778ac3f0e6c343a910a8db9147ca7a4708d550a420f0d3fce8f8f22ee786",
+          "notebooks/render_sample_2d_training.ipynb": "870a1b090d1cd2c16608d57717747dc90c093083deff8b107384c01444f534be",
+          "notebooks/render_sample_3d_inference.ipynb": "977980b5cbf50fd22ec84aecbf2d0e64e13b1a190f9cba447b6f459ec4c72a81",
+          "notebooks/render_sample_3d_multiview_inference.ipynb": "cac8c2ee78b62a906be1f5a41fc124e768951f2668a84f772d6c0ffb5c3739c8",
+          "notebooks/render_sample_3d_multiview_training.ipynb": "7ac641bffc99f54aecf3544b527346eccd8334679eb6f7c7a214250c5c4fed1e",
+          "notebooks/render_sample_3d_training.ipynb": "99d3025caa79260fefc91d7861c56a18c555e6457511e9445f4586ae763c6cbb",
+          "notebooks/render_sample_lidar.ipynb": "b13f43d1324d5490c08517c862afeba93397acc83f1bfe25f28e1c16e93d11c1",
+          "notebooks/render_sample_scene.ipynb": "00cffe890ec492e52222689401dd9847449f05a3b47cccf73482aa1437f588b7",
+          "pyproject.toml": "85a59f6ad9dea948206f5ff88c2e87795b8e02c71c5887816be83195a04c8e67",
+          "src/data_extractor/extract_waymo_dataset.py": "892c5a17bb5b1c877b34ccc0f93d600561c32643df9dd762ecabf806e19cf611",
+          "uv.lock": "9a0afee4515976b86351d6cee84b083aa464dfa8f4544dd882c81d3d3f9f910b"
+        }
+      },
+      "environment": {
+        "torch": "2.11.0",
+        "python": "3.14.9",
+        "numpy": "2.4.4",
+        "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O"
+      },
+      "seed": 0,
+      "dataset": {
+        "dataset_dir": "../data/waymo/processed",
+        "manifest_sha256": "2b219d5b918219189370bbe7b892a95fc2f516304ee7b2a6be3d8e11647f62d5",
+        "transforms_sha256": "5d290b2eaa8699d9080f18ddd873c71527c974b2049995b96d7f7bb1c3cd0ff8",
+        "identity": "manifest",
+        "camera_model": "PINHOLE_ROLLING_SHUTTER",
+        "extractor": {
+          "camera_set": "front",
+          "colour_mask_checked": true,
+          "rectified": true,
+          "rolling_shutter": true,
+          "camera_synced_boxes": "most_visible_only",
+          "dynamic_displacement_m": 0.5,
+          "box_dilation_m": 0.15,
+          "mask_dilation_px": 8
+        },
+        "segment": "segment-15868625208244306149_4340_000_4360_000_with_camera_labels.tfrecord"
+      },
+      "config": {
+        "lr_sh_dc": 0.0025,
+        "lr_sh_rest": null,
+        "lr_scales": 0.005,
+        "lr_opacities": 0.05,
+        "lr_rotations": 0.001,
+        "adam_eps": 1e-15,
+        "position_lr_init": 0.00016,
+        "position_lr_final": 1.6e-06,
+        "position_lr_max_steps": 7000,
+        "densify_every": 100,
+        "densify_from_iter": 500,
+        "densify_until_iter": null,
+        "densify_grad_threshold": 0.0002,
+        "densify_percent_too_big": 0.01,
+        "densify_size_threshold": null,
+        "prune_opacity_threshold": 0.005,
+        "world_space_prune_frac": 0.1,
+        "view_space_radius_max_px": 20.0,
+        "view_space_prune_from_iter": 7000,
+        "max_anisotropy_ratio": 100.0,
+        "opacity_reset_every": null,
+        "lambda_depth": 0.0,
+        "depth_keep_fraction": 0.95,
+        "lambda_alpha_entropy": 0.0,
+        "max_sh_degree": 3,
+        "sh_band_every": 1000,
+        "max_gaussians": 200000
+      },
+      "init": {
+        "n_gaussians": 100000,
+        "requested_n_gaussians": 100000,
+        "voxel_size_m": 0.15,
+        "visibility_filtered": true,
+        "colours": "training-frame cameras only"
+      },
+      "trained_on": {
+        "device": "mps",
+        "dtype": "torch.float32"
+      },
+      "render_size": [
+        480,
+        320
+      ],
+      "epochs": 7000,
+      "skipped_steps": 0,
+      "completed": true
+    }
+  },
+  "dataset": {
+    "dataset_dir": "../data/waymo/processed",
+    "manifest_sha256": "2b219d5b918219189370bbe7b892a95fc2f516304ee7b2a6be3d8e11647f62d5",
+    "transforms_sha256": "5d290b2eaa8699d9080f18ddd873c71527c974b2049995b96d7f7bb1c3cd0ff8",
+    "identity": "manifest",
+    "camera_model": "PINHOLE_ROLLING_SHUTTER",
+    "extractor": {
+      "camera_set": "front",
+      "colour_mask_checked": true,
+      "rectified": true,
+      "rolling_shutter": true,
+      "camera_synced_boxes": "most_visible_only",
+      "dynamic_displacement_m": 0.5,
+      "box_dilation_m": 0.15,
+      "mask_dilation_px": 8
+    },
+    "segment": "segment-15868625208244306149_4340_000_4360_000_with_camera_labels.tfrecord"
+  },
+  "split": {
+    "train": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      33,
+      34,
+      35,
+      37,
+      38,
+      39,
+      41,
+      42,
+      43,
+      45,
+      46,
+      47,
+      49,
+      50,
+      51,
+      53,
+      54,
+      55,
+      57,
+      58,
+      59,
+      61,
+      62,
+      63,
+      65,
+      66,
+      67,
+      69,
+      70,
+      71,
+      73,
+      74,
+      75,
+      77,
+      78,
+      79,
+      81,
+      82,
+      83,
+      85,
+      86,
+      87,
+      89,
+      90,
+      91,
+      93,
+      94,
+      95,
+      97,
+      98,
+      99,
+      101,
+      102,
+      103,
+      105,
+      106,
+      107,
+      109,
+      110,
+      111,
+      113,
+      114,
+      115,
+      117,
+      118,
+      119,
+      121,
+      122,
+      123,
+      125,
+      126,
+      127,
+      129,
+      130,
+      131,
+      133,
+      134,
+      135,
+      137,
+      138,
+      139,
+      141,
+      142,
+      143,
+      145,
+      146,
+      147,
+      149,
+      150,
+      151,
+      153,
+      154,
+      155,
+      157,
+      158,
+      159,
+      161,
+      162,
+      163,
+      165,
+      166,
+      167,
+      169,
+      170,
+      171,
+      173,
+      174,
+      175,
+      177,
+      178,
+      179,
+      181,
+      182,
+      183,
+      185,
+      186,
+      187,
+      189,
+      190,
+      191,
+      193,
+      194,
+      195,
+      197
+    ],
+    "test": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      44,
+      48,
+      52,
+      56,
+      60,
+      64,
+      68,
+      72,
+      76,
+      80,
+      84,
+      88,
+      92,
+      96,
+      100,
+      104,
+      108,
+      112,
+      116,
+      120,
+      124,
+      128,
+      132,
+      136,
+      140,
+      144,
+      148,
+      152,
+      156,
+      160,
+      164,
+      168,
+      172,
+      176,
+      180,
+      184,
+      188,
+      192,
+      196
+    ]
+  },
+  "eval_render_size": [
+    480,
+    320
+  ],
+  "evaluator": {
+    "git": {
+      "commit": "bf56e4972b54011ec3c481d947bc8b091aa5cc3d",
+      "dirty": false,
+      "source_sha256": "926fc2ed5699d30a314935b714595da6e5f2f802626ab150ec05de4033ae1a94",
+      "source_files": {
+        "libs/micro_splatting/pyproject.toml": "9745ac3ff5668f0c43e72dfb01e93612c9ff7db3f841fa9959edb8da20ff4e3b",
+        "libs/micro_splatting/src/micro_splatting/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "libs/micro_splatting/src/micro_splatting/constants.py": "8065f3d1f1b92fec2b11764df76e0141b82bbf386ddf861de9b47e2523622c23",
+        "libs/micro_splatting/src/micro_splatting/data/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "libs/micro_splatting/src/micro_splatting/data/camera.py": "dcdce2b5f88e0a86d7c64cce11e543b2d252cd70eb22886efe56f283d81081ee",
+        "libs/micro_splatting/src/micro_splatting/data/lidar.py": "c7fce185ee245bcbdfe382783b5ac58e25671d97b53b56a23ff9ca4d7edf6084",
+        "libs/micro_splatting/src/micro_splatting/data/model_store.py": "f95612fe7eaa7935aecd32b2bbcbe3542f2c8baa257d12e5b0bd648357f2b9ac",
+        "libs/micro_splatting/src/micro_splatting/data/ply_io.py": "b992d2585a623e2c2c43f4b874da51de65eacccc8b52d66f7943782449791337",
+        "libs/micro_splatting/src/micro_splatting/data/provenance.py": "8a0c04c28076e39807d5dbdda1c4055590ac69c53c42a3b8906e0e6546bc61e2",
+        "libs/micro_splatting/src/micro_splatting/data/rolling_shutter.py": "e94dcbc3cc024877911970b38179fdfe573dc707a6eda530c629a4855180c758",
+        "libs/micro_splatting/src/micro_splatting/data/sweeps.py": "8bd1fa1ef279b325b61596d8ab95e715d08e46d9192fa32380f96871cf97e85f",
+        "libs/micro_splatting/src/micro_splatting/data/waymo.py": "7053767bc698969a4389f328968366f40403d9992ea49d9f53f37c1ba06811ec",
+        "libs/micro_splatting/src/micro_splatting/gaussians/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "libs/micro_splatting/src/micro_splatting/gaussians/adam_state.py": "799edf8fc8302bcd73cd57caf8a507d51978532707838c929ba4881145e01358",
+        "libs/micro_splatting/src/micro_splatting/gaussians/gaussian_set_2d.py": "a864d3ffa5c8b991b126835d242a266523873e864f478e265158e293facbeb93",
+        "libs/micro_splatting/src/micro_splatting/gaussians/gaussian_set_3d.py": "4582bf4dd2c1ae912ea98782cade6afa0f260e3565a6e4e8b23932fe68f4e51f",
+        "libs/micro_splatting/src/micro_splatting/gaussians/gaussian_set_base.py": "f1d846cd6e3554442892fc2e7c00f69acd8e9f3eb3f702db949ab4fc765b68cf",
+        "libs/micro_splatting/src/micro_splatting/gaussians/spherical_harmonics.py": "835a09ee83bcac859e11b1d04924d916d830bb7dfd0ba5c061558de97ce48b98",
+        "libs/micro_splatting/src/micro_splatting/render/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "libs/micro_splatting/src/micro_splatting/render/output.py": "f858371ada928a81b49678f02e675afae544a942429e8ce7e4b137bda9588f80",
+        "libs/micro_splatting/src/micro_splatting/render/renderer_2d.py": "47b507cc5dda52c2a3c5883b7560fd657684408341858d87ed6ad8796ee8906f",
+        "libs/micro_splatting/src/micro_splatting/render/renderer_3d.py": "5b6519e8e6d0be32794b5d2dd8b83d5f8ba84e9e431036c8be8b4daea83417ed",
+        "libs/micro_splatting/src/micro_splatting/render/tiling.py": "2951abee18e21549e62e6e2d53d60bb4f63e2b7b45ed8b6fc5cfc1ecc99502ef",
+        "libs/micro_splatting/src/micro_splatting/training/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "libs/micro_splatting/src/micro_splatting/training/checkpoint.py": "51234849bf60b1fa5f7b75a6f4aa8bc975ffad6858457d3d4687b33bcb499102",
+        "libs/micro_splatting/src/micro_splatting/training/config.py": "b527624103d23530969dfa3ca6f9b59e0233d5099d0707bf325d965f18ed0751",
+        "libs/micro_splatting/src/micro_splatting/training/densifier.py": "16415985885f1e17d6ec98ef397e41b0572ee9ef717bb2c8593eee823429edd0",
+        "libs/micro_splatting/src/micro_splatting/training/loss_functions.py": "99948a71ea4665bc24738496caebe11aff9eb6dfd9dcb7b2c17b9a76b4fb68fa",
+        "libs/micro_splatting/src/micro_splatting/training/optimizer.py": "ca2e92b358cdf5832a16440ab9a1d035c0e4f5f0652d85ad8df953472ddd7dca",
+        "libs/micro_splatting/src/micro_splatting/training/schedule.py": "1a04e1ca58a5728fb06ebcde682bffa209bb3d241afb251b928e009397e719bd",
+        "libs/micro_splatting/src/micro_splatting/training/splat_loss.py": "156ee3ad1df9f89cc3b741322b141c7fa85d5a57a7bef3f223b3b2356bbcdde8",
+        "libs/micro_splatting/src/micro_splatting/training/splat_trainer.py": "5d429f23f376731e26998b9aac151126275ce36120aacbdaf9bfaf2af2ad7a5d",
+        "libs/micro_splatting/src/micro_splatting/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "libs/micro_splatting/src/micro_splatting/utils/device_context.py": "f6ac6be9187acfe88e23d07480787c3a7c6b09590d4c43c2b79762a431e4dd86",
+        "libs/waymo_scene/pyproject.toml": "bd9138b26992583bb43e2b12f786e082e267780fc41a95989f43a91a4be0b0e5",
+        "libs/waymo_scene/src/waymo_scene/__init__.py": "45b1dd1997b3a04772a891f6e2660e1692c2ec20349924a1ad1bebce64bfb08c",
+        "libs/waymo_scene/src/waymo_scene/boxes.py": "b42d3373ea863c9bdb309c3fe8ec97151a20ba1ebe8cc13d013b287737079207",
+        "libs/waymo_scene/src/waymo_scene/cameras.py": "45cbd3ba71402cf9b2c095d26f9c1f5c854fa92527485eb7442986c2aa96c60e",
+        "libs/waymo_scene/src/waymo_scene/layout.py": "a7bf2b782fff380e78cc8e83207507b990df69845868ea602dad89643d579af9",
+        "libs/waymo_scene/src/waymo_scene/ply.py": "0798d0557b18962f8d51fbd2d046802657fb1e6ed1a521f68c013e7beffda6b4",
+        "libs/waymo_scene/src/waymo_scene/rolling_shutter.py": "b24e7a9aa4058c1f5494a76ca10d1139c2a8b63fe7f1d983db453461799bb630",
+        "libs/waymo_scene/src/waymo_scene/sweeps.py": "36ee040e325f410207721fd8c8365da8b9c0737921533d260ca6aebc2eb048fe",
+        "libs/waymo_scene/src/waymo_scene/transforms.py": "700337d6b63e72f3d5c1e8f086dfcc86a06d36d362d97980cbcdbdab3af4c85c",
+        "notebooks/render_sample_2d_inference.ipynb": "deee778ac3f0e6c343a910a8db9147ca7a4708d550a420f0d3fce8f8f22ee786",
+        "notebooks/render_sample_2d_training.ipynb": "870a1b090d1cd2c16608d57717747dc90c093083deff8b107384c01444f534be",
+        "notebooks/render_sample_3d_inference.ipynb": "977980b5cbf50fd22ec84aecbf2d0e64e13b1a190f9cba447b6f459ec4c72a81",
+        "notebooks/render_sample_3d_multiview_inference.ipynb": "cac8c2ee78b62a906be1f5a41fc124e768951f2668a84f772d6c0ffb5c3739c8",
+        "notebooks/render_sample_3d_multiview_training.ipynb": "7ac641bffc99f54aecf3544b527346eccd8334679eb6f7c7a214250c5c4fed1e",
+        "notebooks/render_sample_3d_training.ipynb": "99d3025caa79260fefc91d7861c56a18c555e6457511e9445f4586ae763c6cbb",
+        "notebooks/render_sample_lidar.ipynb": "b13f43d1324d5490c08517c862afeba93397acc83f1bfe25f28e1c16e93d11c1",
+        "notebooks/render_sample_scene.ipynb": "00cffe890ec492e52222689401dd9847449f05a3b47cccf73482aa1437f588b7",
+        "pyproject.toml": "85a59f6ad9dea948206f5ff88c2e87795b8e02c71c5887816be83195a04c8e67",
+        "src/data_extractor/extract_waymo_dataset.py": "892c5a17bb5b1c877b34ccc0f93d600561c32643df9dd762ecabf806e19cf611",
+        "uv.lock": "9a0afee4515976b86351d6cee84b083aa464dfa8f4544dd882c81d3d3f9f910b"
+      }
+    },
+    "environment": {
+      "torch": "2.11.0",
+      "python": "3.14.9",
+      "numpy": "2.4.4",
+      "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O"
+    },
+    "backend": {
+      "device": "mps",
+      "dtype": "torch.float32"
+    }
+  },
+  "metrics": {
+    "psnr": "10*log10(1/MSE), MSE over RGB on static (dynamic-object-masked) pixels",
+    "ssim": "normalized-convolution SSIM, window 11, masked",
+    "psnr_lidar": "PSNR restricted to static pixels carrying a LiDAR return",
+    "depth_med_abs_err_m": "median |rendered - LiDAR| on those pixels; geometric on test rows, self-consistency on train rows"
+  },
+  "aggregates": {
+    "train": {
+      "n": 148,
+      "psnr": 29.988784638370287,
+      "ssim": 0.9183172019752296,
+      "psnr_lidar": 31.778752261091128,
+      "depth_med_abs_err_m": 0.7615014217995308
+    },
+    "test": {
+      "n": 50,
+      "psnr": 29.61320019730861,
+      "ssim": 0.9136754786968231,
+      "psnr_lidar": 31.258442670521127,
+      "depth_med_abs_err_m": 0.7528999328613282
+    }
+  },
+  "frames": [
+    {
+      "frame": 1,
+      "split": "train",
+      "psnr": 26.966018191304112,
+      "ssim": 0.8964568376541138,
+      "psnr_lidar": 30.104721842466155,
+      "depth_med_abs_err_m": 0.7396869659423828
+    },
+    {
+      "frame": 2,
+      "split": "train",
+      "psnr": 27.897400747926973,
+      "ssim": 0.909156322479248,
+      "psnr_lidar": 32.409696068036844,
+      "depth_med_abs_err_m": 0.7364058494567871
+    },
+    {
+      "frame": 3,
+      "split": "train",
+      "psnr": 28.254746919646006,
+      "ssim": 0.9132410883903503,
+      "psnr_lidar": 33.07708528851061,
+      "depth_med_abs_err_m": 0.7166938781738281
+    },
+    {
+      "frame": 5,
+      "split": "train",
+      "psnr": 28.476047168612837,
+      "ssim": 0.9141087532043457,
+      "psnr_lidar": 33.07943019827428,
+      "depth_med_abs_err_m": 0.6954488754272461
+    },
+    {
+      "frame": 6,
+      "split": "train",
+      "psnr": 28.575439246158062,
+      "ssim": 0.9153491258621216,
+      "psnr_lidar": 32.92294094654779,
+      "depth_med_abs_err_m": 0.7000637054443359
+    },
+    {
+      "frame": 7,
+      "split": "train",
+      "psnr": 28.432904309366283,
+      "ssim": 0.9093579053878784,
+      "psnr_lidar": 32.81543003270474,
+      "depth_med_abs_err_m": 0.6875629425048828
+    },
+    {
+      "frame": 9,
+      "split": "train",
+      "psnr": 29.218689652526557,
+      "ssim": 0.9198684096336365,
+      "psnr_lidar": 33.89171441933526,
+      "depth_med_abs_err_m": 0.6759147644042969
+    },
+    {
+      "frame": 10,
+      "split": "train",
+      "psnr": 29.343882876597153,
+      "ssim": 0.9206122159957886,
+      "psnr_lidar": 34.40585032907644,
+      "depth_med_abs_err_m": 0.6710615158081055
+    },
+    {
+      "frame": 11,
+      "split": "train",
+      "psnr": 29.08531277949733,
+      "ssim": 0.9159928560256958,
+      "psnr_lidar": 33.307463443364355,
+      "depth_med_abs_err_m": 0.6673088073730469
+    },
+    {
+      "frame": 13,
+      "split": "train",
+      "psnr": 29.321243185357613,
+      "ssim": 0.9188202619552612,
+      "psnr_lidar": 33.812458891739404,
+      "depth_med_abs_err_m": 0.6729421615600586
+    },
+    {
+      "frame": 14,
+      "split": "train",
+      "psnr": 29.248060791063306,
+      "ssim": 0.9162046313285828,
+      "psnr_lidar": 33.67211456583315,
+      "depth_med_abs_err_m": 0.6813831329345703
+    },
+    {
+      "frame": 15,
+      "split": "train",
+      "psnr": 28.995819318977134,
+      "ssim": 0.910525381565094,
+      "psnr_lidar": 32.89853951082407,
+      "depth_med_abs_err_m": 0.6679716110229492
+    },
+    {
+      "frame": 17,
+      "split": "train",
+      "psnr": 28.549119852524882,
+      "ssim": 0.9014140963554382,
+      "psnr_lidar": 31.039662346999457,
+      "depth_med_abs_err_m": 0.6933269500732422
+    },
+    {
+      "frame": 18,
+      "split": "train",
+      "psnr": 28.702679463576942,
+      "ssim": 0.9041293859481812,
+      "psnr_lidar": 31.860452969279965,
+      "depth_med_abs_err_m": 0.7165203094482422
+    },
+    {
+      "frame": 19,
+      "split": "train",
+      "psnr": 29.109777047542813,
+      "ssim": 0.9107356667518616,
+      "psnr_lidar": 32.394860051812216,
+      "depth_med_abs_err_m": 0.7345895767211914
+    },
+    {
+      "frame": 21,
+      "split": "train",
+      "psnr": 29.78571135061223,
+      "ssim": 0.916562557220459,
+      "psnr_lidar": 33.12285288502947,
+      "depth_med_abs_err_m": 0.7448253631591797
+    },
+    {
+      "frame": 22,
+      "split": "train",
+      "psnr": 30.0792989646378,
+      "ssim": 0.9197829365730286,
+      "psnr_lidar": 33.688437898558725,
+      "depth_med_abs_err_m": 0.7447547912597656
+    },
+    {
+      "frame": 23,
+      "split": "train",
+      "psnr": 30.07856117313154,
+      "ssim": 0.920171856880188,
+      "psnr_lidar": 32.98513147332587,
+      "depth_med_abs_err_m": 0.7656402587890625
+    },
+    {
+      "frame": 25,
+      "split": "train",
+      "psnr": 31.262627873237548,
+      "ssim": 0.93304044008255,
+      "psnr_lidar": 34.183199676385236,
+      "depth_med_abs_err_m": 0.7937660217285156
+    },
+    {
+      "frame": 26,
+      "split": "train",
+      "psnr": 31.324735056515564,
+      "ssim": 0.9347816705703735,
+      "psnr_lidar": 33.86501874357049,
+      "depth_med_abs_err_m": 0.8055753707885742
+    },
+    {
+      "frame": 27,
+      "split": "train",
+      "psnr": 32.11912236807228,
+      "ssim": 0.940951943397522,
+      "psnr_lidar": 34.89303856664141,
+      "depth_med_abs_err_m": 0.8116617202758789
+    },
+    {
+      "frame": 29,
+      "split": "train",
+      "psnr": 32.015392404031694,
+      "ssim": 0.9404894113540649,
+      "psnr_lidar": 33.48759279848832,
+      "depth_med_abs_err_m": 0.824223518371582
+    },
+    {
+      "frame": 30,
+      "split": "train",
+      "psnr": 32.382121992886624,
+      "ssim": 0.943865954875946,
+      "psnr_lidar": 33.87199611290413,
+      "depth_med_abs_err_m": 0.8349533081054688
+    },
+    {
+      "frame": 31,
+      "split": "train",
+      "psnr": 31.9749845771384,
+      "ssim": 0.9415040016174316,
+      "psnr_lidar": 32.72452122328003,
+      "depth_med_abs_err_m": 0.842015266418457
+    },
+    {
+      "frame": 33,
+      "split": "train",
+      "psnr": 33.1319278725945,
+      "ssim": 0.9492855072021484,
+      "psnr_lidar": 34.541452654539924,
+      "depth_med_abs_err_m": 0.8421993255615234
+    },
+    {
+      "frame": 34,
+      "split": "train",
+      "psnr": 33.504605553027936,
+      "ssim": 0.9512766003608704,
+      "psnr_lidar": 35.017431212576064,
+      "depth_med_abs_err_m": 0.8257980346679688
+    },
+    {
+      "frame": 35,
+      "split": "train",
+      "psnr": 33.25028703949452,
+      "ssim": 0.9483252167701721,
+      "psnr_lidar": 34.51940321219577,
+      "depth_med_abs_err_m": 0.8168010711669922
+    },
+    {
+      "frame": 37,
+      "split": "train",
+      "psnr": 34.137265076699876,
+      "ssim": 0.9551497101783752,
+      "psnr_lidar": 36.254014084299584,
+      "depth_med_abs_err_m": 0.8246545791625977
+    },
+    {
+      "frame": 38,
+      "split": "train",
+      "psnr": 33.859446629303044,
+      "ssim": 0.953491747379303,
+      "psnr_lidar": 35.69957275722841,
+      "depth_med_abs_err_m": 0.8228549957275391
+    },
+    {
+      "frame": 39,
+      "split": "train",
+      "psnr": 34.26315900983908,
+      "ssim": 0.9563974142074585,
+      "psnr_lidar": 36.47092944274059,
+      "depth_med_abs_err_m": 0.8350257873535156
+    },
+    {
+      "frame": 41,
+      "split": "train",
+      "psnr": 31.397574430277324,
+      "ssim": 0.9356286525726318,
+      "psnr_lidar": 31.398778154627216,
+      "depth_med_abs_err_m": 0.8597488403320312
+    },
+    {
+      "frame": 42,
+      "split": "train",
+      "psnr": 33.40857038678229,
+      "ssim": 0.9523333311080933,
+      "psnr_lidar": 34.44019958081127,
+      "depth_med_abs_err_m": 0.8887462615966797
+    },
+    {
+      "frame": 43,
+      "split": "train",
+      "psnr": 33.03085790470674,
+      "ssim": 0.9487943649291992,
+      "psnr_lidar": 34.61762084311707,
+      "depth_med_abs_err_m": 0.8638935089111328
+    },
+    {
+      "frame": 45,
+      "split": "train",
+      "psnr": 32.71160042164661,
+      "ssim": 0.9464578628540039,
+      "psnr_lidar": 34.01468352751591,
+      "depth_med_abs_err_m": 0.8340935707092285
+    },
+    {
+      "frame": 46,
+      "split": "train",
+      "psnr": 34.19551156403211,
+      "ssim": 0.9563038945198059,
+      "psnr_lidar": 36.035193144309254,
+      "depth_med_abs_err_m": 0.8533477783203125
+    },
+    {
+      "frame": 47,
+      "split": "train",
+      "psnr": 33.497162312759606,
+      "ssim": 0.9512672424316406,
+      "psnr_lidar": 35.195753961574226,
+      "depth_med_abs_err_m": 0.8772978782653809
+    },
+    {
+      "frame": 49,
+      "split": "train",
+      "psnr": 31.87155290529777,
+      "ssim": 0.9400826096534729,
+      "psnr_lidar": 31.85516142611485,
+      "depth_med_abs_err_m": 0.8807792663574219
+    },
+    {
+      "frame": 50,
+      "split": "train",
+      "psnr": 32.657391424116106,
+      "ssim": 0.9464027285575867,
+      "psnr_lidar": 33.062154026656955,
+      "depth_med_abs_err_m": 0.9089193344116211
+    },
+    {
+      "frame": 51,
+      "split": "train",
+      "psnr": 31.820401166118334,
+      "ssim": 0.9404700398445129,
+      "psnr_lidar": 31.909912768689843,
+      "depth_med_abs_err_m": 0.911041259765625
+    },
+    {
+      "frame": 53,
+      "split": "train",
+      "psnr": 31.556725206503074,
+      "ssim": 0.9364643692970276,
+      "psnr_lidar": 31.7610066769591,
+      "depth_med_abs_err_m": 0.9141731262207031
+    },
+    {
+      "frame": 54,
+      "split": "train",
+      "psnr": 31.59004397888497,
+      "ssim": 0.9375715255737305,
+      "psnr_lidar": 31.439123521721935,
+      "depth_med_abs_err_m": 0.9325218200683594
+    },
+    {
+      "frame": 55,
+      "split": "train",
+      "psnr": 32.788889440737705,
+      "ssim": 0.9477720260620117,
+      "psnr_lidar": 33.036880676371155,
+      "depth_med_abs_err_m": 0.9463901519775391
+    },
+    {
+      "frame": 57,
+      "split": "train",
+      "psnr": 32.90897745128093,
+      "ssim": 0.9475473165512085,
+      "psnr_lidar": 33.38818044129174,
+      "depth_med_abs_err_m": 0.9515323638916016
+    },
+    {
+      "frame": 58,
+      "split": "train",
+      "psnr": 32.66252930932889,
+      "ssim": 0.9465524554252625,
+      "psnr_lidar": 33.22626929199753,
+      "depth_med_abs_err_m": 0.9478168487548828
+    },
+    {
+      "frame": 59,
+      "split": "train",
+      "psnr": 32.19070301694599,
+      "ssim": 0.9432553052902222,
+      "psnr_lidar": 33.16384730943346,
+      "depth_med_abs_err_m": 0.9354276657104492
+    },
+    {
+      "frame": 61,
+      "split": "train",
+      "psnr": 32.82600084629364,
+      "ssim": 0.948256254196167,
+      "psnr_lidar": 35.25534960541822,
+      "depth_med_abs_err_m": 0.9037017822265625
+    },
+    {
+      "frame": 62,
+      "split": "train",
+      "psnr": 32.25328928811284,
+      "ssim": 0.9445425868034363,
+      "psnr_lidar": 34.55929190424631,
+      "depth_med_abs_err_m": 0.8768806457519531
+    },
+    {
+      "frame": 63,
+      "split": "train",
+      "psnr": 31.72830490053926,
+      "ssim": 0.9399281144142151,
+      "psnr_lidar": 34.17391623934375,
+      "depth_med_abs_err_m": 0.8797225952148438
+    },
+    {
+      "frame": 65,
+      "split": "train",
+      "psnr": 31.23123704541646,
+      "ssim": 0.9388712048530579,
+      "psnr_lidar": 34.55384153942707,
+      "depth_med_abs_err_m": 0.8787317276000977
+    },
+    {
+      "frame": 66,
+      "split": "train",
+      "psnr": 30.792255877391916,
+      "ssim": 0.935042679309845,
+      "psnr_lidar": 34.22903120858201,
+      "depth_med_abs_err_m": 0.8397560119628906
+    },
+    {
+      "frame": 67,
+      "split": "train",
+      "psnr": 29.945214247123786,
+      "ssim": 0.924319326877594,
+      "psnr_lidar": 32.65275128595461,
+      "depth_med_abs_err_m": 0.8207626342773438
+    },
+    {
+      "frame": 69,
+      "split": "train",
+      "psnr": 29.826047820730093,
+      "ssim": 0.921383261680603,
+      "psnr_lidar": 32.94423289529711,
+      "depth_med_abs_err_m": 0.785700798034668
+    },
+    {
+      "frame": 70,
+      "split": "train",
+      "psnr": 28.701540281325716,
+      "ssim": 0.9064494371414185,
+      "psnr_lidar": 31.406255620714255,
+      "depth_med_abs_err_m": 0.7623825073242188
+    },
+    {
+      "frame": 71,
+      "split": "train",
+      "psnr": 25.439478071234962,
+      "ssim": 0.8336399793624878,
+      "psnr_lidar": 25.294310638857787,
+      "depth_med_abs_err_m": 0.7370395660400391
+    },
+    {
+      "frame": 73,
+      "split": "train",
+      "psnr": 29.33794207894248,
+      "ssim": 0.9175195097923279,
+      "psnr_lidar": 32.68281738460639,
+      "depth_med_abs_err_m": 0.6714029312133789
+    },
+    {
+      "frame": 74,
+      "split": "train",
+      "psnr": 29.620128826053985,
+      "ssim": 0.918168306350708,
+      "psnr_lidar": 32.49267308497834,
+      "depth_med_abs_err_m": 0.638634204864502
+    },
+    {
+      "frame": 75,
+      "split": "train",
+      "psnr": 29.433955185183223,
+      "ssim": 0.9161165356636047,
+      "psnr_lidar": 32.54738212407983,
+      "depth_med_abs_err_m": 0.6218681335449219
+    },
+    {
+      "frame": 77,
+      "split": "train",
+      "psnr": 29.160575820788537,
+      "ssim": 0.9112114906311035,
+      "psnr_lidar": 31.319831844835733,
+      "depth_med_abs_err_m": 0.4526653289794922
+    },
+    {
+      "frame": 78,
+      "split": "train",
+      "psnr": 29.3094925959103,
+      "ssim": 0.9059101939201355,
+      "psnr_lidar": 30.882371773090345,
+      "depth_med_abs_err_m": 0.42891502380371094
+    },
+    {
+      "frame": 79,
+      "split": "train",
+      "psnr": 29.1311696353927,
+      "ssim": 0.9039366841316223,
+      "psnr_lidar": 29.92035957582919,
+      "depth_med_abs_err_m": 0.43511962890625
+    },
+    {
+      "frame": 81,
+      "split": "train",
+      "psnr": 28.083108777088455,
+      "ssim": 0.8841242790222168,
+      "psnr_lidar": 28.470331037469666,
+      "depth_med_abs_err_m": 0.41457366943359375
+    },
+    {
+      "frame": 82,
+      "split": "train",
+      "psnr": 27.929099086293746,
+      "ssim": 0.8892481923103333,
+      "psnr_lidar": 28.265209824378644,
+      "depth_med_abs_err_m": 0.37260866165161133
+    },
+    {
+      "frame": 83,
+      "split": "train",
+      "psnr": 28.502758029110964,
+      "ssim": 0.8966829776763916,
+      "psnr_lidar": 28.738189653789675,
+      "depth_med_abs_err_m": 0.3537006378173828
+    },
+    {
+      "frame": 85,
+      "split": "train",
+      "psnr": 27.384911022100237,
+      "ssim": 0.8742744326591492,
+      "psnr_lidar": 27.293175587373476,
+      "depth_med_abs_err_m": 0.3484382629394531
+    },
+    {
+      "frame": 86,
+      "split": "train",
+      "psnr": 28.6916178936212,
+      "ssim": 0.8900872468948364,
+      "psnr_lidar": 28.485668337091326,
+      "depth_med_abs_err_m": 0.3333740234375
+    },
+    {
+      "frame": 87,
+      "split": "train",
+      "psnr": 28.610120507714264,
+      "ssim": 0.8812146186828613,
+      "psnr_lidar": 28.859110234654004,
+      "depth_med_abs_err_m": 0.3458290100097656
+    },
+    {
+      "frame": 89,
+      "split": "train",
+      "psnr": 25.76037486101169,
+      "ssim": 0.8284387588500977,
+      "psnr_lidar": 25.13091046235298,
+      "depth_med_abs_err_m": 0.3686676025390625
+    },
+    {
+      "frame": 90,
+      "split": "train",
+      "psnr": 29.154018567493132,
+      "ssim": 0.904900848865509,
+      "psnr_lidar": 29.364556453091044,
+      "depth_med_abs_err_m": 0.3740205764770508
+    },
+    {
+      "frame": 91,
+      "split": "train",
+      "psnr": 29.544387963272847,
+      "ssim": 0.9059134125709534,
+      "psnr_lidar": 30.266879704176432,
+      "depth_med_abs_err_m": 0.4008021354675293
+    },
+    {
+      "frame": 93,
+      "split": "train",
+      "psnr": 30.476325426760678,
+      "ssim": 0.9195255041122437,
+      "psnr_lidar": 30.892074465045674,
+      "depth_med_abs_err_m": 0.4063701629638672
+    },
+    {
+      "frame": 94,
+      "split": "train",
+      "psnr": 30.34227802202206,
+      "ssim": 0.9178375005722046,
+      "psnr_lidar": 30.291185506197806,
+      "depth_med_abs_err_m": 0.3977489471435547
+    },
+    {
+      "frame": 95,
+      "split": "train",
+      "psnr": 29.177035616333665,
+      "ssim": 0.8976030945777893,
+      "psnr_lidar": 29.021350058209766,
+      "depth_med_abs_err_m": 0.4213409423828125
+    },
+    {
+      "frame": 97,
+      "split": "train",
+      "psnr": 28.805032915720314,
+      "ssim": 0.894716739654541,
+      "psnr_lidar": 28.180961976867344,
+      "depth_med_abs_err_m": 0.4886770248413086
+    },
+    {
+      "frame": 98,
+      "split": "train",
+      "psnr": 29.929016451759217,
+      "ssim": 0.9157525300979614,
+      "psnr_lidar": 29.246730096646782,
+      "depth_med_abs_err_m": 0.5178661346435547
+    },
+    {
+      "frame": 99,
+      "split": "train",
+      "psnr": 28.947233832919178,
+      "ssim": 0.9120705723762512,
+      "psnr_lidar": 27.75349806653889,
+      "depth_med_abs_err_m": 0.5624961853027344
+    },
+    {
+      "frame": 101,
+      "split": "train",
+      "psnr": 30.349981485654794,
+      "ssim": 0.9184859395027161,
+      "psnr_lidar": 30.094211376619086,
+      "depth_med_abs_err_m": 0.6741552352905273
+    },
+    {
+      "frame": 102,
+      "split": "train",
+      "psnr": 30.52572015831607,
+      "ssim": 0.9221857786178589,
+      "psnr_lidar": 31.101274142265723,
+      "depth_med_abs_err_m": 0.7325515747070312
+    },
+    {
+      "frame": 103,
+      "split": "train",
+      "psnr": 29.64864161401817,
+      "ssim": 0.9066811800003052,
+      "psnr_lidar": 29.780551628140955,
+      "depth_med_abs_err_m": 0.7688102722167969
+    },
+    {
+      "frame": 105,
+      "split": "train",
+      "psnr": 27.137725549263006,
+      "ssim": 0.8653411865234375,
+      "psnr_lidar": 26.802290081423372,
+      "depth_med_abs_err_m": 0.8367252349853516
+    },
+    {
+      "frame": 106,
+      "split": "train",
+      "psnr": 27.46612674378276,
+      "ssim": 0.8734471797943115,
+      "psnr_lidar": 27.621530743050535,
+      "depth_med_abs_err_m": 0.8075861930847168
+    },
+    {
+      "frame": 107,
+      "split": "train",
+      "psnr": 28.44870894035017,
+      "ssim": 0.8960274457931519,
+      "psnr_lidar": 29.74813281646272,
+      "depth_med_abs_err_m": 0.8206291198730469
+    },
+    {
+      "frame": 109,
+      "split": "train",
+      "psnr": 28.644961786812182,
+      "ssim": 0.9060852527618408,
+      "psnr_lidar": 30.055582075636348,
+      "depth_med_abs_err_m": 0.8404960632324219
+    },
+    {
+      "frame": 110,
+      "split": "train",
+      "psnr": 29.260125778115437,
+      "ssim": 0.9091281890869141,
+      "psnr_lidar": 30.953144557533005,
+      "depth_med_abs_err_m": 0.8953304290771484
+    },
+    {
+      "frame": 111,
+      "split": "train",
+      "psnr": 29.05622380047747,
+      "ssim": 0.9088250398635864,
+      "psnr_lidar": 30.834758597204544,
+      "depth_med_abs_err_m": 0.9640474319458008
+    },
+    {
+      "frame": 113,
+      "split": "train",
+      "psnr": 29.649072489845814,
+      "ssim": 0.9163531064987183,
+      "psnr_lidar": 31.93789268469983,
+      "depth_med_abs_err_m": 1.1066055297851562
+    },
+    {
+      "frame": 114,
+      "split": "train",
+      "psnr": 30.316722977193187,
+      "ssim": 0.9237454533576965,
+      "psnr_lidar": 32.58180593471544,
+      "depth_med_abs_err_m": 1.2723970413208008
+    },
+    {
+      "frame": 115,
+      "split": "train",
+      "psnr": 29.705159679758992,
+      "ssim": 0.9179375171661377,
+      "psnr_lidar": 30.876885044033994,
+      "depth_med_abs_err_m": 1.1577873229980469
+    },
+    {
+      "frame": 117,
+      "split": "train",
+      "psnr": 30.4709449579966,
+      "ssim": 0.9275035262107849,
+      "psnr_lidar": 31.901582142751298,
+      "depth_med_abs_err_m": 1.1700992584228516
+    },
+    {
+      "frame": 118,
+      "split": "train",
+      "psnr": 30.472948921590838,
+      "ssim": 0.9261958599090576,
+      "psnr_lidar": 32.059906769734376,
+      "depth_med_abs_err_m": 1.1365394592285156
+    },
+    {
+      "frame": 119,
+      "split": "train",
+      "psnr": 30.488524579909345,
+      "ssim": 0.9265693426132202,
+      "psnr_lidar": 32.35837051138573,
+      "depth_med_abs_err_m": 1.3172540664672852
+    },
+    {
+      "frame": 121,
+      "split": "train",
+      "psnr": 30.629245076845958,
+      "ssim": 0.9286195039749146,
+      "psnr_lidar": 32.70601811591839,
+      "depth_med_abs_err_m": 1.1506080627441406
+    },
+    {
+      "frame": 122,
+      "split": "train",
+      "psnr": 30.803271078831717,
+      "ssim": 0.9303455352783203,
+      "psnr_lidar": 32.839654461337446,
+      "depth_med_abs_err_m": 1.207305908203125
+    },
+    {
+      "frame": 123,
+      "split": "train",
+      "psnr": 30.499238081004595,
+      "ssim": 0.9258238077163696,
+      "psnr_lidar": 32.03277372647917,
+      "depth_med_abs_err_m": 1.2287883758544922
+    },
+    {
+      "frame": 125,
+      "split": "train",
+      "psnr": 30.254100810255316,
+      "ssim": 0.9252371191978455,
+      "psnr_lidar": 31.223166097287024,
+      "depth_med_abs_err_m": 0.8944735527038574
+    },
+    {
+      "frame": 126,
+      "split": "train",
+      "psnr": 30.96305985374748,
+      "ssim": 0.9288977980613708,
+      "psnr_lidar": 32.2590632466879,
+      "depth_med_abs_err_m": 0.9003829956054688
+    },
+    {
+      "frame": 127,
+      "split": "train",
+      "psnr": 30.5010528578866,
+      "ssim": 0.9254065752029419,
+      "psnr_lidar": 31.345493622925133,
+      "depth_med_abs_err_m": 0.8802833557128906
+    },
+    {
+      "frame": 129,
+      "split": "train",
+      "psnr": 31.02378529554235,
+      "ssim": 0.9270805716514587,
+      "psnr_lidar": 31.725581714191676,
+      "depth_med_abs_err_m": 0.9151363372802734
+    },
+    {
+      "frame": 130,
+      "split": "train",
+      "psnr": 31.097435181126876,
+      "ssim": 0.9279208183288574,
+      "psnr_lidar": 32.41331628037369,
+      "depth_med_abs_err_m": 0.9497499465942383
+    },
+    {
+      "frame": 131,
+      "split": "train",
+      "psnr": 30.620422705288437,
+      "ssim": 0.9262214303016663,
+      "psnr_lidar": 31.793729227970754,
+      "depth_med_abs_err_m": 0.9319887161254883
+    },
+    {
+      "frame": 133,
+      "split": "train",
+      "psnr": 30.70845510658712,
+      "ssim": 0.9284719824790955,
+      "psnr_lidar": 32.16015370984334,
+      "depth_med_abs_err_m": 0.9592971801757812
+    },
+    {
+      "frame": 134,
+      "split": "train",
+      "psnr": 30.756404932201782,
+      "ssim": 0.9308769106864929,
+      "psnr_lidar": 32.502370782071644,
+      "depth_med_abs_err_m": 0.980743408203125
+    },
+    {
+      "frame": 135,
+      "split": "train",
+      "psnr": 30.501251457187074,
+      "ssim": 0.9307392239570618,
+      "psnr_lidar": 32.029402656733716,
+      "depth_med_abs_err_m": 0.9835395812988281
+    },
+    {
+      "frame": 137,
+      "split": "train",
+      "psnr": 30.459385914954638,
+      "ssim": 0.9347550868988037,
+      "psnr_lidar": 32.85918918735095,
+      "depth_med_abs_err_m": 0.9000396728515625
+    },
+    {
+      "frame": 138,
+      "split": "train",
+      "psnr": 30.18378229461906,
+      "ssim": 0.9330199360847473,
+      "psnr_lidar": 32.377276774802894,
+      "depth_med_abs_err_m": 0.8518085479736328
+    },
+    {
+      "frame": 139,
+      "split": "train",
+      "psnr": 29.93954400275311,
+      "ssim": 0.9312353730201721,
+      "psnr_lidar": 31.794598513091557,
+      "depth_med_abs_err_m": 0.8250846862792969
+    },
+    {
+      "frame": 141,
+      "split": "train",
+      "psnr": 29.656899576891583,
+      "ssim": 0.9286616444587708,
+      "psnr_lidar": 31.558810608883327,
+      "depth_med_abs_err_m": 0.7076435089111328
+    },
+    {
+      "frame": 142,
+      "split": "train",
+      "psnr": 29.57600027370621,
+      "ssim": 0.9246627688407898,
+      "psnr_lidar": 31.651737831872417,
+      "depth_med_abs_err_m": 0.6945500373840332
+    },
+    {
+      "frame": 143,
+      "split": "train",
+      "psnr": 29.491494243893236,
+      "ssim": 0.9209712743759155,
+      "psnr_lidar": 31.35197933389439,
+      "depth_med_abs_err_m": 0.6868057250976562
+    },
+    {
+      "frame": 145,
+      "split": "train",
+      "psnr": 29.782098708984954,
+      "ssim": 0.9190539121627808,
+      "psnr_lidar": 31.18883580563996,
+      "depth_med_abs_err_m": 0.7121143341064453
+    },
+    {
+      "frame": 146,
+      "split": "train",
+      "psnr": 29.894614381951243,
+      "ssim": 0.9158748984336853,
+      "psnr_lidar": 31.188251170861776,
+      "depth_med_abs_err_m": 0.7377681732177734
+    },
+    {
+      "frame": 147,
+      "split": "train",
+      "psnr": 30.31215934137325,
+      "ssim": 0.9138752818107605,
+      "psnr_lidar": 31.772452646540717,
+      "depth_med_abs_err_m": 0.7935714721679688
+    },
+    {
+      "frame": 149,
+      "split": "train",
+      "psnr": 30.396245788208645,
+      "ssim": 0.9129652976989746,
+      "psnr_lidar": 31.44323739546902,
+      "depth_med_abs_err_m": 0.7670292854309082
+    },
+    {
+      "frame": 150,
+      "split": "train",
+      "psnr": 29.9933438105384,
+      "ssim": 0.9148381352424622,
+      "psnr_lidar": 31.31617988584314,
+      "depth_med_abs_err_m": 0.7248191833496094
+    },
+    {
+      "frame": 151,
+      "split": "train",
+      "psnr": 29.54475717251617,
+      "ssim": 0.9119507670402527,
+      "psnr_lidar": 30.88505342734788,
+      "depth_med_abs_err_m": 0.6958389282226562
+    },
+    {
+      "frame": 153,
+      "split": "train",
+      "psnr": 29.764032555937693,
+      "ssim": 0.9190176725387573,
+      "psnr_lidar": 31.17840630478749,
+      "depth_med_abs_err_m": 0.7057647705078125
+    },
+    {
+      "frame": 154,
+      "split": "train",
+      "psnr": 29.99662783800279,
+      "ssim": 0.9202142953872681,
+      "psnr_lidar": 31.30671450847844,
+      "depth_med_abs_err_m": 0.7521400451660156
+    },
+    {
+      "frame": 155,
+      "split": "train",
+      "psnr": 30.064709043387833,
+      "ssim": 0.9197784066200256,
+      "psnr_lidar": 31.426360043750773,
+      "depth_med_abs_err_m": 0.7705516815185547
+    },
+    {
+      "frame": 157,
+      "split": "train",
+      "psnr": 30.08942394284336,
+      "ssim": 0.9170553088188171,
+      "psnr_lidar": 31.578543865971255,
+      "depth_med_abs_err_m": 0.8250503540039062
+    },
+    {
+      "frame": 158,
+      "split": "train",
+      "psnr": 29.6376561411261,
+      "ssim": 0.9102222919464111,
+      "psnr_lidar": 30.17946734626163,
+      "depth_med_abs_err_m": 0.8537750244140625
+    },
+    {
+      "frame": 159,
+      "split": "train",
+      "psnr": 29.523887684485484,
+      "ssim": 0.9062430262565613,
+      "psnr_lidar": 30.6200850306801,
+      "depth_med_abs_err_m": 0.8801670074462891
+    },
+    {
+      "frame": 161,
+      "split": "train",
+      "psnr": 29.360237226119075,
+      "ssim": 0.9039354920387268,
+      "psnr_lidar": 31.162601541803777,
+      "depth_med_abs_err_m": 0.9754142761230469
+    },
+    {
+      "frame": 162,
+      "split": "train",
+      "psnr": 29.6203845428183,
+      "ssim": 0.9114744663238525,
+      "psnr_lidar": 31.291897021526474,
+      "depth_med_abs_err_m": 0.9516353607177734
+    },
+    {
+      "frame": 163,
+      "split": "train",
+      "psnr": 29.204712403594595,
+      "ssim": 0.9089025259017944,
+      "psnr_lidar": 30.282481723233204,
+      "depth_med_abs_err_m": 0.9305753707885742
+    },
+    {
+      "frame": 165,
+      "split": "train",
+      "psnr": 29.55297028640914,
+      "ssim": 0.9184589385986328,
+      "psnr_lidar": 31.634038400689008,
+      "depth_med_abs_err_m": 0.8848991394042969
+    },
+    {
+      "frame": 166,
+      "split": "train",
+      "psnr": 29.633619891461926,
+      "ssim": 0.9202843904495239,
+      "psnr_lidar": 32.03148777878555,
+      "depth_med_abs_err_m": 0.9236106872558594
+    },
+    {
+      "frame": 167,
+      "split": "train",
+      "psnr": 29.060041170201988,
+      "ssim": 0.9135514497756958,
+      "psnr_lidar": 31.042125431464473,
+      "depth_med_abs_err_m": 0.961003303527832
+    },
+    {
+      "frame": 169,
+      "split": "train",
+      "psnr": 29.353210097143783,
+      "ssim": 0.914375364780426,
+      "psnr_lidar": 32.058559972189705,
+      "depth_med_abs_err_m": 1.030670166015625
+    },
+    {
+      "frame": 170,
+      "split": "train",
+      "psnr": 29.363329310411327,
+      "ssim": 0.918018639087677,
+      "psnr_lidar": 32.098725747191075,
+      "depth_med_abs_err_m": 0.9216585159301758
+    },
+    {
+      "frame": 171,
+      "split": "train",
+      "psnr": 29.074206818455494,
+      "ssim": 0.9141213893890381,
+      "psnr_lidar": 31.439952112636455,
+      "depth_med_abs_err_m": 0.8867301940917969
+    },
+    {
+      "frame": 173,
+      "split": "train",
+      "psnr": 28.551425307033597,
+      "ssim": 0.9052156209945679,
+      "psnr_lidar": 31.60615163225771,
+      "depth_med_abs_err_m": 0.827336311340332
+    },
+    {
+      "frame": 174,
+      "split": "train",
+      "psnr": 28.792769720555043,
+      "ssim": 0.9145936369895935,
+      "psnr_lidar": 31.870356588328242,
+      "depth_med_abs_err_m": 0.5671234130859375
+    },
+    {
+      "frame": 175,
+      "split": "train",
+      "psnr": 28.983116212870478,
+      "ssim": 0.9148135781288147,
+      "psnr_lidar": 32.217023024687464,
+      "depth_med_abs_err_m": 0.48375892639160156
+    },
+    {
+      "frame": 177,
+      "split": "train",
+      "psnr": 28.62955034351273,
+      "ssim": 0.9099088907241821,
+      "psnr_lidar": 31.244068458636317,
+      "depth_med_abs_err_m": 0.4776611328125
+    },
+    {
+      "frame": 178,
+      "split": "train",
+      "psnr": 28.912108289294977,
+      "ssim": 0.9153512120246887,
+      "psnr_lidar": 32.3735026421696,
+      "depth_med_abs_err_m": 0.4832773208618164
+    },
+    {
+      "frame": 179,
+      "split": "train",
+      "psnr": 28.81102968002883,
+      "ssim": 0.9136903882026672,
+      "psnr_lidar": 32.277220028546004,
+      "depth_med_abs_err_m": 0.5186653137207031
+    },
+    {
+      "frame": 181,
+      "split": "train",
+      "psnr": 29.02363492102335,
+      "ssim": 0.9148136973381042,
+      "psnr_lidar": 32.2828997635738,
+      "depth_med_abs_err_m": 0.6023654937744141
+    },
+    {
+      "frame": 182,
+      "split": "train",
+      "psnr": 29.137437936168848,
+      "ssim": 0.9138550758361816,
+      "psnr_lidar": 31.609711243260556,
+      "depth_med_abs_err_m": 0.621882438659668
+    },
+    {
+      "frame": 183,
+      "split": "train",
+      "psnr": 27.828112057451975,
+      "ssim": 0.8984096646308899,
+      "psnr_lidar": 29.491291424126157,
+      "depth_med_abs_err_m": 0.6162209510803223
+    },
+    {
+      "frame": 185,
+      "split": "train",
+      "psnr": 28.516741374076986,
+      "ssim": 0.9019501209259033,
+      "psnr_lidar": 29.944248310682493,
+      "depth_med_abs_err_m": 0.5316095352172852
+    },
+    {
+      "frame": 186,
+      "split": "train",
+      "psnr": 28.585408965487005,
+      "ssim": 0.9052222967147827,
+      "psnr_lidar": 29.943121406796166,
+      "depth_med_abs_err_m": 0.5087051391601562
+    },
+    {
+      "frame": 187,
+      "split": "train",
+      "psnr": 28.898825680523835,
+      "ssim": 0.911168098449707,
+      "psnr_lidar": 30.70033953622529,
+      "depth_med_abs_err_m": 0.5091972351074219
+    },
+    {
+      "frame": 189,
+      "split": "train",
+      "psnr": 28.96629384719401,
+      "ssim": 0.9077849388122559,
+      "psnr_lidar": 30.78771995314746,
+      "depth_med_abs_err_m": 0.5241541862487793
+    },
+    {
+      "frame": 190,
+      "split": "train",
+      "psnr": 29.06169386723084,
+      "ssim": 0.9081425666809082,
+      "psnr_lidar": 30.427388548712734,
+      "depth_med_abs_err_m": 0.5222806930541992
+    },
+    {
+      "frame": 191,
+      "split": "train",
+      "psnr": 28.900997505203513,
+      "ssim": 0.9056453108787537,
+      "psnr_lidar": 30.356857392413936,
+      "depth_med_abs_err_m": 0.5576534271240234
+    },
+    {
+      "frame": 193,
+      "split": "train",
+      "psnr": 28.691210173302025,
+      "ssim": 0.8999139070510864,
+      "psnr_lidar": 30.697471483256408,
+      "depth_med_abs_err_m": 0.6189060211181641
+    },
+    {
+      "frame": 194,
+      "split": "train",
+      "psnr": 28.37901471933863,
+      "ssim": 0.8948683142662048,
+      "psnr_lidar": 30.416863141899935,
+      "depth_med_abs_err_m": 0.6338768005371094
+    },
+    {
+      "frame": 195,
+      "split": "train",
+      "psnr": 28.392203799700788,
+      "ssim": 0.8976495265960693,
+      "psnr_lidar": 31.28546228807462,
+      "depth_med_abs_err_m": 0.6630630493164062
+    },
+    {
+      "frame": 197,
+      "split": "train",
+      "psnr": 27.0410348114454,
+      "ssim": 0.8846378326416016,
+      "psnr_lidar": 30.52991842926375,
+      "depth_med_abs_err_m": 0.6632843017578125
+    },
+    {
+      "frame": 0,
+      "split": "test",
+      "psnr": 24.28158652244132,
+      "ssim": 0.8638994693756104,
+      "psnr_lidar": 25.58399686071221,
+      "depth_med_abs_err_m": 0.7768697738647461
+    },
+    {
+      "frame": 4,
+      "split": "test",
+      "psnr": 28.415112637821696,
+      "ssim": 0.914267897605896,
+      "psnr_lidar": 33.38818182015938,
+      "depth_med_abs_err_m": 0.6988315582275391
+    },
+    {
+      "frame": 8,
+      "split": "test",
+      "psnr": 29.08067321793324,
+      "ssim": 0.9177204966545105,
+      "psnr_lidar": 34.23886167948053,
+      "depth_med_abs_err_m": 0.6848793029785156
+    },
+    {
+      "frame": 12,
+      "split": "test",
+      "psnr": 28.611071082047175,
+      "ssim": 0.9064809679985046,
+      "psnr_lidar": 32.10572197569046,
+      "depth_med_abs_err_m": 0.6594505310058594
+    },
+    {
+      "frame": 16,
+      "split": "test",
+      "psnr": 28.383303607971243,
+      "ssim": 0.8964342474937439,
+      "psnr_lidar": 31.09319900662409,
+      "depth_med_abs_err_m": 0.6791181564331055
+    },
+    {
+      "frame": 20,
+      "split": "test",
+      "psnr": 29.270773840856545,
+      "ssim": 0.9121196866035461,
+      "psnr_lidar": 32.10316066202332,
+      "depth_med_abs_err_m": 0.7470340728759766
+    },
+    {
+      "frame": 24,
+      "split": "test",
+      "psnr": 30.785354262413623,
+      "ssim": 0.9274395108222961,
+      "psnr_lidar": 33.641861090418885,
+      "depth_med_abs_err_m": 0.7878780364990234
+    },
+    {
+      "frame": 28,
+      "split": "test",
+      "psnr": 32.214633912017,
+      "ssim": 0.9421945214271545,
+      "psnr_lidar": 34.38975668205747,
+      "depth_med_abs_err_m": 0.8228654861450195
+    },
+    {
+      "frame": 32,
+      "split": "test",
+      "psnr": 32.28653602552138,
+      "ssim": 0.9427054524421692,
+      "psnr_lidar": 33.35431573801792,
+      "depth_med_abs_err_m": 0.8555622100830078
+    },
+    {
+      "frame": 36,
+      "split": "test",
+      "psnr": 33.720339393240806,
+      "ssim": 0.952125608921051,
+      "psnr_lidar": 35.69962957444443,
+      "depth_med_abs_err_m": 0.8308506011962891
+    },
+    {
+      "frame": 40,
+      "split": "test",
+      "psnr": 31.978288937603402,
+      "ssim": 0.9417462944984436,
+      "psnr_lidar": 32.75217536989605,
+      "depth_med_abs_err_m": 0.8520298004150391
+    },
+    {
+      "frame": 44,
+      "split": "test",
+      "psnr": 31.718792850837033,
+      "ssim": 0.9388756155967712,
+      "psnr_lidar": 32.72263849684665,
+      "depth_med_abs_err_m": 0.8335013389587402
+    },
+    {
+      "frame": 48,
+      "split": "test",
+      "psnr": 33.82353951160644,
+      "ssim": 0.9537460207939148,
+      "psnr_lidar": 35.45381134877034,
+      "depth_med_abs_err_m": 0.8686037063598633
+    },
+    {
+      "frame": 52,
+      "split": "test",
+      "psnr": 32.41610738772656,
+      "ssim": 0.9443356990814209,
+      "psnr_lidar": 32.899345216552604,
+      "depth_med_abs_err_m": 0.9032230377197266
+    },
+    {
+      "frame": 56,
+      "split": "test",
+      "psnr": 31.468946834162004,
+      "ssim": 0.935876190662384,
+      "psnr_lidar": 31.272228287340177,
+      "depth_med_abs_err_m": 0.9464054107666016
+    },
+    {
+      "frame": 60,
+      "split": "test",
+      "psnr": 33.02719079109878,
+      "ssim": 0.9495838284492493,
+      "psnr_lidar": 34.78112946146754,
+      "depth_med_abs_err_m": 0.9173202514648438
+    },
+    {
+      "frame": 64,
+      "split": "test",
+      "psnr": 30.81055708018487,
+      "ssim": 0.9325976371765137,
+      "psnr_lidar": 33.084428782263444,
+      "depth_med_abs_err_m": 0.8740806579589844
+    },
+    {
+      "frame": 68,
+      "split": "test",
+      "psnr": 30.031156754395777,
+      "ssim": 0.9243927001953125,
+      "psnr_lidar": 33.391828801858466,
+      "depth_med_abs_err_m": 0.8014755249023438
+    },
+    {
+      "frame": 72,
+      "split": "test",
+      "psnr": 29.136256734514383,
+      "ssim": 0.914476215839386,
+      "psnr_lidar": 32.34132410534863,
+      "depth_med_abs_err_m": 0.7017927169799805
+    },
+    {
+      "frame": 76,
+      "split": "test",
+      "psnr": 29.189902624824345,
+      "ssim": 0.9108244776725769,
+      "psnr_lidar": 31.32278784796036,
+      "depth_med_abs_err_m": 0.468231201171875
+    },
+    {
+      "frame": 80,
+      "split": "test",
+      "psnr": 28.603904499060295,
+      "ssim": 0.8926516771316528,
+      "psnr_lidar": 28.99181023079813,
+      "depth_med_abs_err_m": 0.41706085205078125
+    },
+    {
+      "frame": 84,
+      "split": "test",
+      "psnr": 28.441399714685133,
+      "ssim": 0.8957474231719971,
+      "psnr_lidar": 28.82843974394836,
+      "depth_med_abs_err_m": 0.35437583923339844
+    },
+    {
+      "frame": 88,
+      "split": "test",
+      "psnr": 26.9127474555453,
+      "ssim": 0.8613061904907227,
+      "psnr_lidar": 26.82654507343529,
+      "depth_med_abs_err_m": 0.3588123321533203
+    },
+    {
+      "frame": 92,
+      "split": "test",
+      "psnr": 29.868630435735003,
+      "ssim": 0.9104745984077454,
+      "psnr_lidar": 30.34334352090022,
+      "depth_med_abs_err_m": 0.43338775634765625
+    },
+    {
+      "frame": 96,
+      "split": "test",
+      "psnr": 27.805651489728064,
+      "ssim": 0.8731991052627563,
+      "psnr_lidar": 27.36169344675021,
+      "depth_med_abs_err_m": 0.4461493492126465
+    },
+    {
+      "frame": 100,
+      "split": "test",
+      "psnr": 28.10644218773994,
+      "ssim": 0.9042857885360718,
+      "psnr_lidar": 27.341476649736958,
+      "depth_med_abs_err_m": 0.5890626907348633
+    },
+    {
+      "frame": 104,
+      "split": "test",
+      "psnr": 27.339327251639943,
+      "ssim": 0.8672069311141968,
+      "psnr_lidar": 27.235355844163493,
+      "depth_med_abs_err_m": 0.7971477508544922
+    },
+    {
+      "frame": 108,
+      "split": "test",
+      "psnr": 28.655703185252502,
+      "ssim": 0.9005342721939087,
+      "psnr_lidar": 30.34716532678765,
+      "depth_med_abs_err_m": 0.8298854827880859
+    },
+    {
+      "frame": 112,
+      "split": "test",
+      "psnr": 29.23395155074324,
+      "ssim": 0.9075469374656677,
+      "psnr_lidar": 31.07166994595303,
+      "depth_med_abs_err_m": 1.0349416732788086
+    },
+    {
+      "frame": 116,
+      "split": "test",
+      "psnr": 29.880022013529143,
+      "ssim": 0.9217857122421265,
+      "psnr_lidar": 31.213073055872375,
+      "depth_med_abs_err_m": 1.1787376403808594
+    },
+    {
+      "frame": 120,
+      "split": "test",
+      "psnr": 30.375476405387445,
+      "ssim": 0.9267469048500061,
+      "psnr_lidar": 32.27289224852514,
+      "depth_med_abs_err_m": 1.0810928344726562
+    },
+    {
+      "frame": 124,
+      "split": "test",
+      "psnr": 30.349644195398334,
+      "ssim": 0.9274839162826538,
+      "psnr_lidar": 31.93310682084721,
+      "depth_med_abs_err_m": 0.8954181671142578
+    },
+    {
+      "frame": 128,
+      "split": "test",
+      "psnr": 30.45479318584659,
+      "ssim": 0.9218062162399292,
+      "psnr_lidar": 31.214315641863912,
+      "depth_med_abs_err_m": 0.9017066955566406
+    },
+    {
+      "frame": 132,
+      "split": "test",
+      "psnr": 30.31098415018288,
+      "ssim": 0.9242343306541443,
+      "psnr_lidar": 31.68461557964556,
+      "depth_med_abs_err_m": 0.9239912033081055
+    },
+    {
+      "frame": 136,
+      "split": "test",
+      "psnr": 30.315978531575976,
+      "ssim": 0.9308624267578125,
+      "psnr_lidar": 32.188052196743996,
+      "depth_med_abs_err_m": 0.9267730712890625
+    },
+    {
+      "frame": 140,
+      "split": "test",
+      "psnr": 29.71837201562986,
+      "ssim": 0.9290845990180969,
+      "psnr_lidar": 31.506392120656518,
+      "depth_med_abs_err_m": 0.7541093826293945
+    },
+    {
+      "frame": 144,
+      "split": "test",
+      "psnr": 29.301794881544808,
+      "ssim": 0.9149280190467834,
+      "psnr_lidar": 30.640661065130487,
+      "depth_med_abs_err_m": 0.6928243637084961
+    },
+    {
+      "frame": 148,
+      "split": "test",
+      "psnr": 29.806173864048198,
+      "ssim": 0.9035678505897522,
+      "psnr_lidar": 30.562384968812644,
+      "depth_med_abs_err_m": 0.7974085807800293
+    },
+    {
+      "frame": 152,
+      "split": "test",
+      "psnr": 29.593293873833993,
+      "ssim": 0.9148656725883484,
+      "psnr_lidar": 31.10878245432238,
+      "depth_med_abs_err_m": 0.6736373901367188
+    },
+    {
+      "frame": 156,
+      "split": "test",
+      "psnr": 30.065114470437702,
+      "ssim": 0.9180173277854919,
+      "psnr_lidar": 31.395060625946,
+      "depth_med_abs_err_m": 0.8017196655273438
+    },
+    {
+      "frame": 160,
+      "split": "test",
+      "psnr": 29.08180870328673,
+      "ssim": 0.8975318074226379,
+      "psnr_lidar": 30.201992293108813,
+      "depth_med_abs_err_m": 0.9181594848632812
+    },
+    {
+      "frame": 164,
+      "split": "test",
+      "psnr": 28.55821915366061,
+      "ssim": 0.9007074236869812,
+      "psnr_lidar": 29.187442655287438,
+      "depth_med_abs_err_m": 0.8991737365722656
+    },
+    {
+      "frame": 168,
+      "split": "test",
+      "psnr": 28.88420065551668,
+      "ssim": 0.9096171259880066,
+      "psnr_lidar": 30.80407046549107,
+      "depth_med_abs_err_m": 0.9883384704589844
+    },
+    {
+      "frame": 172,
+      "split": "test",
+      "psnr": 28.451823541455585,
+      "ssim": 0.9029742479324341,
+      "psnr_lidar": 30.40515500968404,
+      "depth_med_abs_err_m": 0.8727607727050781
+    },
+    {
+      "frame": 176,
+      "split": "test",
+      "psnr": 28.46500941243645,
+      "ssim": 0.9051383137702942,
+      "psnr_lidar": 30.638043243704637,
+      "depth_med_abs_err_m": 0.4808974266052246
+    },
+    {
+      "frame": 180,
+      "split": "test",
+      "psnr": 28.596712757799633,
+      "ssim": 0.9106989502906799,
+      "psnr_lidar": 31.91355834909439,
+      "depth_med_abs_err_m": 0.5558834075927734
+    },
+    {
+      "frame": 184,
+      "split": "test",
+      "psnr": 28.364622994937235,
+      "ssim": 0.9007827043533325,
+      "psnr_lidar": 30.307267566449386,
+      "depth_med_abs_err_m": 0.5760049819946289
+    },
+    {
+      "frame": 188,
+      "split": "test",
+      "psnr": 28.60901048263894,
+      "ssim": 0.9057954549789429,
+      "psnr_lidar": 30.256730122561187,
+      "depth_med_abs_err_m": 0.5215950012207031
+    },
+    {
+      "frame": 192,
+      "split": "test",
+      "psnr": 28.39573656194096,
+      "ssim": 0.8966866135597229,
+      "psnr_lidar": 29.685769415749522,
+      "depth_med_abs_err_m": 0.5736303329467773
+    },
+    {
+      "frame": 196,
+      "split": "test",
+      "psnr": 27.463336234995758,
+      "ssim": 0.885662853717804,
+      "psnr_lidar": 29.83488503615324,
+      "depth_med_abs_err_m": 0.6603069305419922
+    }
+  ]
+}

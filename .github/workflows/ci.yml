@@ -1,0 +1,24 @@
+# Tests + lint on every push and PR. Deliberately small: the point is that the full test suite
+# and a clean ruff run are CHECKED, not that the pipeline is clever. Training and
+# extraction stay local — CI has no GPU, no Waymo data, and no business having either.
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+      - run: uv sync
+      # The torch in uv.lock is the macOS/MPS build's version; on Linux CI the same
+      # version resolves to the CPU wheel, which is all the tests need.
+      - run: uv run pytest -q
+      # Pinned: an unpinned linter turns every ruff release into a
+      # potential CI failure on an untouched repository.
+      - run: uvx ruff@0.14.14 check .

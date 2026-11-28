@@ -1,0 +1,74 @@
+[project]
+name = "thesis-3dgs"
+version = "0.1.0"
+description = "3D Gaussian Splatting for static street-scene reconstruction from Waymo data"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "numpy",
+    "matplotlib",
+    "ipywidgets",
+    "tqdm",
+    "opencv-python-headless",
+    "micro-splatting",
+    "waymo-scene",
+    "pillow>=12.2.0",
+    "torchvision>=0.26.0",
+    "plyfile>=1.1.3",
+    "jupyter>=1.1.1",
+    "plotly>=6.6.0",
+]
+
+# The root project is an AGGREGATOR: it pins the workspace's dependencies and hosts
+# the notebooks. Its wheel ships no code on purpose — auto-discovery used to package
+# src/data_extractor, whose tensorflow / waymo-open-dataset imports are Docker-only
+# and undeclared here, so the built wheel imported straight into
+# ModuleNotFoundError. The extractor is run from the repository via Docker, never
+# from a wheel.
+[tool.setuptools]
+packages = []
+py-modules = []
+
+[tool.uv.workspace]
+members = [
+    "libs/micro_splatting",
+    "libs/waymo_scene",
+]
+
+[tool.uv.sources]
+micro-splatting = { workspace = true, editable = true }
+waymo-scene = { workspace = true, editable = true }
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]
+
+[tool.pytest.ini_options]
+# waymo_scene is the contract between the extractor and the training code — the dataset
+# layout, the file formats, the camera model, and the geometry that decides which LiDAR
+# returns and which pixels get DELETED. It is exercised here rather than only inside a
+# Docker image, where it would run unverified.
+testpaths = [
+    "libs/micro_splatting/tests",
+    "libs/waymo_scene/tests",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+# Correctness only, on purpose: F catches real bugs (undefined names, unused imports,
+# shadowed variables), E4/E7/E9 the errors worth blocking on. No style opinions — the
+# codebase's comment/naming conventions are deliberate and predate the linter.
+select = ["E4", "E7", "E9", "F", "B", "NPY"]
+ignore = [
+    "E731",  # lambda assignments — used deliberately in tests for tiny fakes
+    "E741",  # ambiguous single-letter names — l, w, h ARE the box dimensions here
+    "E702",  # semicolons — the compact `x = zeros(...); x[:5] = True` fixture style
+]
+
+[tool.ruff.lint.per-file-ignores]
+"notebooks/*" = ["E402", "F821"]
