@@ -285,5 +285,5 @@ attributions to the methods this code implements.
 Please cite the release you used. [`CITATION.cff`](CITATION.cff) has the metadata (GitHub
 shows it under "Cite this repository"):
 
-> Fár, G. (2026). *thesis-3dgs: 3D Gaussian Splatting for street scenes* (Version 1.0.0)
+> Fár, G. (2026). *thesis-3dgs: 3D Gaussian Splatting for street scenes* (Version 1.0.1)
 > [Computer software]. https://github.com/gergofar/thesis-3dgs

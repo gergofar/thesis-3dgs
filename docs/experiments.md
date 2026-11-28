@@ -6,8 +6,9 @@ findings survive outside of any one conversation.
 Commit hashes in this log (and the `git.commit` fields of the run reports under
 `models/`) refer to the private development history. The public repository starts from a
 single release commit; its sources differ from the ones the reports record (`source_sha256`)
-only in comments, docstrings, the package description, one help text and one printed
-message. That is checked at export: with docstrings dropped and string constants masked,
+only in comments, docstrings, the package description, one help text, one printed
+message, and the notebooks' `import json, re` split into one import per name (which the
+linter requires). That is checked at export: with docstrings dropped and string constants masked,
 every Python file and notebook code cell has the same syntax tree as at the commit the
 runs executed.
 
